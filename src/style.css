@@ -1,0 +1,30 @@
+.containner{
+    width: 300px;
+    border-radius: 30px;
+    padding: 10px;
+  
+    margin: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    box-shadow: 4px 4px 30px rgba(0,0,0,0.2);
+    gap: 30px;
+    align-items: center;
+}
+.list{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.containner:hover{
+    transform: translateY(-10px);
+    box-shadow: 4px 4px 30px rgba(0,0,0,0.6);
+
+    transition: 0.5s;
+}
+.card__list{
+    flex-grow: 1;
+    flex-basis: 23%;
+}
+
